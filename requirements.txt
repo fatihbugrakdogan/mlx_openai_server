@@ -1,0 +1,21 @@
+# Core dependencies
+fastapi==0.115.0
+uvicorn==0.30.6  # Using standard uvicorn without optional speedups
+pydantic==2.9.2
+python-multipart==0.0.10
+
+# MLX and MLX-LM
+mlx>=0.18.0
+mlx-lm>=0.19.0
+
+# Additional dependencies
+transformers>=4.39.0
+huggingface-hub>=0.24.0
+numpy>=1.26.0
+safetensors>=0.4.2
+
+# Optional for better performance (if compatible with your Python version)
+# Uncomment these if you're using Python < 3.13:
+# orjson==3.10.7
+# httptools==0.6.1
+# uvloop==0.20.0; sys_platform != 'win32'
